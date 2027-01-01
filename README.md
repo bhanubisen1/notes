@@ -38,3 +38,7 @@ Notes are stored as one JSON file each in `data/notes`, next to the built app. T
 ## Command line
 
 `Notes.exe` takes `--new`, `--sticky`, `--quit`, `--startup` and `--data <folder>`. The last one runs a separate copy with its own notes, which is handy for testing.
+
+## License
+
+[MIT](LICENSE). This covers the code in this repository. The WebView2 libraries in `lib/` belong to Microsoft and are under Microsoft's own license.
