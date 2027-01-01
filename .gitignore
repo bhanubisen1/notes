@@ -1,0 +1,8 @@
+# never commit notes, pictures, settings or the browser cache
+data/
+webview/
+*.log
+# build output
+*.exe
+*.tmp
+__pycache__/
