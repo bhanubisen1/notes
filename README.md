@@ -4,6 +4,12 @@ A small notes app for the Windows desktop, in the spirit of Apple Notes. It can 
 
 ![Notes in dark mode](docs/screenshot.png)
 
+## Download
+
+[**Download Notes for Windows 11**](https://github.com/bhanubisen1/notes/releases/latest) (the `Notes-1.0.0.zip` file, under 1 MB)
+
+Unzip it somewhere permanent, such as your user folder, and double-click `Notes.exe`. Nothing is installed. If Windows says it protected your PC, choose More info, then Run anyway: it says that because the app is not signed.
+
 ## What it does
 
 - Keep on top: a pin on every window, remembered between restarts
@@ -13,7 +19,7 @@ A small notes app for the Windows desktop, in the spirit of Apple Notes. It can 
 - Saves as you type, with a daily backup of the text
 - Light and dark mode, tray icon, and Win+Shift+N to show or hide it from anywhere
 
-## Build
+## Build it yourself
 
 Needs Windows 11 with the Edge WebView2 runtime (already part of Windows 11). There is nothing else to install: it uses the C# compiler that ships with Windows.
 
@@ -41,4 +47,4 @@ Notes are stored as one JSON file each in `data/notes`, next to the built app. T
 
 ## License
 
-[MIT](LICENSE). This covers the code in this repository. The WebView2 libraries in `lib/` belong to Microsoft and are under Microsoft's own license.
+[MIT](LICENSE). This covers the code in this repository. The WebView2 libraries in `lib/` belong to Microsoft and are under [Microsoft's own license](lib/LICENSE-WebView2.txt).
